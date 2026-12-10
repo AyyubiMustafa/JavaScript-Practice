@@ -60,7 +60,7 @@ console.log(re2.replace("p", "lo")); // it will only replace the first value
 
 // 7 - replaceall() : replce all specific words or value with new value.
 let re3 = "Helpoppppppp World";
-console.log(re3.replace("p", "l")); // it will replace all p with l.
+console.log(re3.replaceAll("p", "l")); // it will replace all p with l.
 
 // 8 - chartAt() : it will find value from specific index no.
 console.log(fN.charAt(0));
